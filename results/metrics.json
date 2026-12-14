@@ -1,0 +1,60 @@
+{
+  "seed": 17,
+  "population": 6000,
+  "experiments": [
+    {
+      "moment": 1,
+      "n_train": 1416,
+      "n_validation": 737,
+      "n_test_scored": 722,
+      "n_test_eligible": 1500,
+      "outcome_observation_rate": 0.4813,
+      "selected_alpha": 100.0,
+      "baseline": {
+        "mae": 0.9185,
+        "rmse": 1.1635,
+        "mean_prediction": 0.3061,
+        "mean_outcome": 0.3204
+      },
+      "ridge": {
+        "mae": 0.7837,
+        "rmse": 0.9948,
+        "mean_prediction": 0.3549,
+        "mean_outcome": 0.3204
+      },
+      "error_by_observed_outcome_tercile": {
+        "middle": 0.4716,
+        "low": 0.9708,
+        "high": 0.9074
+      },
+      "mae_when_action_events_missing": 0.8881
+    },
+    {
+      "moment": 3,
+      "n_train": 845,
+      "n_validation": 451,
+      "n_test_scored": 410,
+      "n_test_eligible": 904,
+      "outcome_observation_rate": 0.4535,
+      "selected_alpha": 100.0,
+      "baseline": {
+        "mae": 0.925,
+        "rmse": 1.168,
+        "mean_prediction": 0.345,
+        "mean_outcome": 0.3278
+      },
+      "ridge": {
+        "mae": 0.6868,
+        "rmse": 0.8814,
+        "mean_prediction": 0.418,
+        "mean_outcome": 0.3278
+      },
+      "error_by_observed_outcome_tercile": {
+        "middle": 0.4619,
+        "high": 0.7353,
+        "low": 0.8615
+      },
+      "mae_when_action_events_missing": 0.8624
+    }
+  ]
+}
